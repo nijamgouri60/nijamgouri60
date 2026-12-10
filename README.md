@@ -11,11 +11,12 @@ Full-stack / Backend developer. I like building real products end to end — fro
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python, JavaScript, C, C++, SQL
-**Frontend:** React, HTML, CSS
-**Backend:** Node.js, Express.js, REST APIs
-**Database:** MongoDB, MySQL
-**Tools:** Git, GitHub, JWT, Socket.io
+- **Languages:** C++, Python, C, JavaScript, SQL, HTML, CSS
+- **Full-Stack & APIs:** Node.js, Express.js, React, REST APIs, Socket.io, JWT Authentication, Google OAuth, bcrypt
+- **Databases:** MySQL, PostgreSQL, MongoDB, MariaDB
+- **AI/ML & Data:** scikit-learn, Pandas, NumPy, Keras/TensorFlow, Ollama (local LLM), Data Processing, Feature Engineering
+- **CS Fundamentals:** Data Structures & Algorithms, OOP, Design Patterns, DBMS, Operating Systems, Computer Architecture, Computer Networks, Statistics & Probability
+- **Tools & Platforms:** Git, GitHub, Linux, VS Code, MS Excel
 
 ## 🚀 Projects
 
